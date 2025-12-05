@@ -134,6 +134,6 @@ A full **working demo** is provided to showcase real functionality. https://www.
 
 **Mahnoor Solangi**
 Email: bushramahnoor6@gmail.com
-Portfolio: 
+Portfolio: https://bushramahnoor6.wixsite.com/my-portfolio/
 
 
